@@ -1,4 +1,4 @@
-# Inode (noqeri-fs)
+# Inode
 
 **Filesystem operations.**
 
