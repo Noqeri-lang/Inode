@@ -1,6 +1,10 @@
-# noqeri-fs
+# Inode ()
 
-Part of the Noqeri project ecosystem.
+**Filesystem operations.**
+
+## Overview
+
+Inode provides filesystem access, file and directory operations, metadata, and related utilities.
 
 ## License
 
